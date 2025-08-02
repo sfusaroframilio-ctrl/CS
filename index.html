@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parceria Casa Speciale - Expanda Sua Marca</title>
+    <!-- Carregando Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcf7f2; /* Tom de marrom claro para o fundo */
+            color: #1f2937;
+        }
+
+        /* Estilo da seção principal (Hero) */
+        .hero-section {
+            background-image: url('https://images.unsplash.com/photo-1598007328905-2ce9633e6912?q=80&w=2670&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            color: white;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+        .card-shadow {
+             box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        .section-padding {
+            padding: 4rem 1rem;
+        }
+        .input-style {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            background-color: #374151;
+            color: #ffffff;
+            -webkit-input-placeholder: #9ca3af;
+            -moz-placeholder: #9ca3af;
+            -ms-input-placeholder: #9ca3af;
+            placeholder: #9ca3af;
+            outline: 2px solid transparent;
+            outline-offset: 2px;
+        }
+        .input-style:focus {
+            outline-color: #f7a938; /* Cor ocre para o foco */
+        }
+        .btn-primary {
+            background-color: #f7a938; /* Cor ocre para o botão */
+            color: #ffffff;
+            font-weight: bold;
+        }
+        .btn-primary:hover {
+            background-color: #e69123;
+        }
+        .text-accent {
+            color: #f7a938; /* Cor ocre para destaques */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seção Principal (Hero) -->
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="z-10 text-center px-4">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-4">Expanda Sua Marca e Alcance Novos Clientes</h1>
+            <p class="text-lg sm:text-xl md:text-2xl font-light">
+                Uma Parceria de Valor no Design de Alto Padrão
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Seção de Introdução -->
+        <section class="section-padding bg-white card-shadow rounded-xl mx-4 sm:mx-8 md:mx-16 my-16">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-xl sm:text-2xl font-light mb-8">
+                    A Casa Speciale é o seu parceiro em vendas online, conectando fabricantes de móveis e artigos de decoração de alto padrão a um público exclusivo e engajado. Nosso modelo de negócio foca em simplificar suas vendas e ampliar sua marca, permitindo que você se concentre na excelência de seus produtos.
+                </p>
+                <p class="text-xl font-medium">
+                    Temos em nossa equipe profissionais com mais de 20 anos em vendas de produtos de alto valor agregado, garantindo que sua marca tenha a melhor representação no mercado.
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção "Nossos Diferenciais" -->
+        <section class="section-padding">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Nossos Diferenciais</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <h4 class="text-xl font-semibold mb-2">Público Qualificado</h4>
+                        <p class="text-gray-600">Alcance clientes que já valorizam design e qualidade, reduzindo seu esforço de marketing para aquisição de público.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <h4 class="text-xl font-semibold mb-2">Vendas Simplificadas</h4>
+                        <p class="text-gray-600">Nós atuamos como seus representantes de vendas online, cuidando da exposição e da conexão com o cliente, para que você foque na produção.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <h4 class="text-xl font-semibold mb-2">Experiência Comprovada</h4>
+                        <p class="text-gray-600">Nossa equipe possui mais de 10 anos de expertise em móveis e artigos de decoração de alto valor agregado, contribuindo para impulsionar sua marca no mercado.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <h4 class="text-xl font-semibold mb-2">Curadoria Especializada</h4>
+                        <p class="text-gray-600">Uma equipe com profundo conhecimento, garantindo que sua marca se posicione acima das melhores do mercado de alto padrão.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção "Como Funciona a Parceria" -->
+        <section class="bg-gray-100 py-16 md:py-24 px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Como Funciona a Parceria</h2>
+            <div class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Passo 1 -->
+                <div class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md">
+                    <span class="text-5xl font-bold text-accent mb-4">1.</span>
+                    <h3 class="text-2xl font-semibold mb-2">Conecte-se Conosco</h3>
+                    <p class="text-gray-600">Preencha o formulário e nos conte sobre a sua marca e seus produtos de alto padrão.</p>
+                </div>
+                <!-- Passo 2 -->
+                <div class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md">
+                    <span class="text-5xl font-bold text-accent mb-4">2.</span>
+                    <h3 class="text-2xl font-semibold mb-2">Avaliação da Curadoria</h3>
+                    <p class="text-gray-600">Nossa equipe especializada fará a curadoria dos seus produtos para garantir a excelência e o alinhamento com a Casa Speciale.</p>
+                </div>
+                <!-- Passo 3 -->
+                <div class="flex flex-col items-center p-6 bg-white rounded-xl shadow-md">
+                    <span class="text-5xl font-bold text-accent mb-4">3.</span>
+                    <h3 class="text-2xl font-semibold mb-2">Comece a Vender</h3>
+                    <p class="text-gray-600">Após a aprovação, sua marca ganha destaque em nossa vitrine, pronta para alcançar novos clientes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato/CTA -->
+        <section class="bg-stone-800 text-white py-16 md:py-24 px-4 sm:px-6 lg:px-8 rounded-xl mx-4 sm:mx-8 md:mx-16 my-16">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Pronto para Crescer?</h2>
+                <p class="text-lg mb-8">
+                    Preencha o formulário e dê o primeiro passo para uma parceria de sucesso.
+                </p>
+                <form class="space-y-6">
+                    <input type="text" placeholder="Nome da Empresa" class="input-style">
+                    <input type="text" placeholder="Nome do Contato" class="input-style">
+                    <input type="email" placeholder="E-mail" class="input-style">
+                    <input type="tel" placeholder="Telefone" class="input-style">
+                    <input type="url" placeholder="Link para o Instagram/Website da Marca" class="input-style">
+                    <textarea placeholder="Mensagem (opcional)" rows="4" class="input-style"></textarea>
+                    <button type="submit" class="w-full py-4 btn-primary rounded-lg text-lg transition-colors duration-300">
+                        Envie sua Aplicação
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-stone-900 text-gray-400 text-center py-8 px-4">
+        <div class="max-w-4xl mx-auto">
+            <p>&copy; 2024 Casa Speciale. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
